@@ -1,0 +1,141 @@
+{
+  "@@locale": "zh_TW",
+  "appName": "卦境",
+  "homeTab": "首頁",
+  "meTab": "我的",
+  "homeSubtitle": "以六爻節奏整理問題，在一次完整起卦中獲得可執行的情緒指引。",
+  "homeCapabilitiesTitle": "首版能力",
+  "homeCapability1": "1. 輸入問題，選擇關注主題。",
+  "homeCapability2": "2. 連續投幣 6 次，自動生成主卦與變卦。",
+  "homeCapability3": "3. 查看一句話結果、詳細解讀並分享。",
+  "startDivinationButton": "開始占卜",
+  "dailyReadingComingSoonButton": "今日一卦（即將開放）",
+  "complianceNotice": "本應用僅提供娛樂占卜與傳統文化體驗，不構成醫療、投資或未來結果承諾。",
+  "dailyReadingTitle": "今日一卦",
+  "dailyReadingReservedTitle": "V1.5 預留能力",
+  "dailyReadingComingSoonDescription": "今日一卦將在 V1.5 開放，目前版本先完成起卦與結果閉環。",
+  "divinationSetupTitle": "問卦設定",
+  "divinationTopicTitle": "占卜類型",
+  "divinationTopicCareer": "事業",
+  "divinationTopicLove": "感情",
+  "divinationTopicWealth": "財運",
+  "divinationTopicGeneral": "其它（預設）",
+  "optionalQuestionTitle": "問題（可選）",
+  "optionalQuestionHint": "你可以寫下此刻最想確認的問題，也可以留空直接起卦。",
+  "currentInfoTitle": "當前資訊",
+  "timezoneFieldLabel": "當前時區",
+  "currentTimeFieldLabel": "當前時間",
+  "lunarFieldLabel": "農曆干支",
+  "locationFieldLabel": "地理位置",
+  "loadingLabel": "讀取中",
+  "calculatingLabel": "計算中",
+  "locationResolving": "正在申請定位權限並取得目前位置",
+  "locationPermissionHint": "進入頁面時已申請定位權限，未授權則不顯示",
+  "enteringShakePageButton": "進入搖卦頁...",
+  "nextStepButton": "下一步",
+  "shakePageTitle": "搖卦頁",
+  "refillForm": "重新填寫",
+  "hexagramInterpretationTitle": "卦象解讀",
+  "restartDivination": "重新起卦",
+  "coinRulesTitle": "投幣規則",
+  "coinRuleOldYang": "3 陽 = 老陽（變爻）",
+  "coinRuleYoungYang": "2 陽 1 陰 = 少陽",
+  "coinRuleYoungYin": "2 陰 1 陽 = 少陰",
+  "coinRuleOldYin": "3 陰 = 老陰（變爻）",
+  "shakeDivinationTitle": "搖動起卦",
+  "ritualIntroLabel": "銅錢在上，龜殼在下。點擊開始占卜後，銅錢會收入殼中，等待你搖動手機。",
+  "ritualLoadingCoinsLabel": "銅錢正在入殼，準備開始這一輪起卦。",
+  "ritualWaitingShakeLabel": "請拿起手機搖動。檢測到停止後，龜殼會倒出銅錢並判定當前爻。",
+  "ritualShakingLabel": "正在感應搖動強度，保持自然節奏，停下後自動落幣。",
+  "ritualPouringLabel": "龜殼倒出銅錢，正在根據正反面判定本輪爻象。",
+  "ritualLineFocusLabel": "本輪卦象已顯現，稍後會歸位到左上角。",
+  "ritualLineDockingLabel": "卦象正在歸位，準備進入下一輪。",
+  "ritualFinalExpandLabel": "六爻已成，正在展開完整卦象。",
+  "ritualResultReadyLabel": "卦象解讀已生成。",
+  "shakeGuideIdle": "請搖動手機",
+  "shakeGuideActive": "繼續自然搖動，停下後自動落幣",
+  "shakeGuideDescription": "系統會在你停止搖動後自動判定當前爻。",
+  "shakeGuideFallbackDescription": "目前環境無法穩定讀取感測器，可點擊下方按鈕模擬搖動。",
+  "shakeGuideSimulateButton": "未觸發時，點此模擬搖動",
+  "shakeGuideSimulateOnlyButton": "點擊模擬搖動",
+  "coinFaceYang": "陽",
+  "coinFaceYin": "陰",
+  "lineOldYang": "老陽",
+  "lineYoungYang": "少陽",
+  "lineOldYin": "老陰",
+  "lineYoungYin": "少陰",
+  "resultPageTitle": "結果",
+  "resultEmptyTitle": "還沒有可展示的結果",
+  "resultEmptyMessage": "請先完成 6 次投幣，再進入結果頁。",
+  "resultEmptyAction": "返回起卦",
+  "resultDetailTitle": "詳細解讀",
+  "hexagramStructureTitle": "六爻結構",
+  "questionLabel": "你的問題：",
+  "contextSnapshotTitle": "問卦背景",
+  "timezoneLabel": "時區：",
+  "currentTimeLabel": "時間：",
+  "lunarLabel": "農曆：",
+  "locationLabel": "位置：",
+  "fallbackSummary": "眼前局勢有推進空間，但更適合在觀察中穩步行動。",
+  "fallbackDetail": "目前卦象暫無專屬解讀，建議把注意力放回現實處境：先釐清目標，再用穩定節奏推進下一步。",
+  "shareResultButton": "分享結果",
+  "shareTitle": "卦境 · 本次占卜結果",
+  "shareQuestionEmpty": "未填寫具體問題",
+  "shareSummaryLabel": "一句話：{value}",
+  "@shareSummaryLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "shareDetailLabel": "補充：{value}",
+  "@shareDetailLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "primaryHexagramLabel": "主卦：{value}",
+  "@primaryHexagramLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "changedHexagramLabel": "變卦：{value}",
+  "@changedHexagramLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "generatedAtLabel": "起卦時間：{value}",
+  "@generatedAtLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "hexagramLineOrdinal": "第{value}爻",
+  "@hexagramLineOrdinal": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "historyTitle": "占卜歷史",
+  "historyEntryDescription": "查看本地保存的起卦記錄，並進入對應結果頁回看。",
+  "historyEmptyState": "還沒有歷史記錄，完成一次占卜後會自動保存到這裡。",
+  "historyLoadError": "歷史記錄讀取失敗，請稍後重試。",
+  "historyResultTitle": "歷史結果",
+  "historyResultMissing": "沒有找到對應的歷史記錄。",
+  "historySummaryChip": "歷史回看",
+  "meNicknamePlaceholder": "未登入用戶",
+  "meSubtitlePlaceholder": "以平穩節奏記錄每一次問卦。",
+  "themeModeTitle": "主題模式",
+  "themeModeSystem": "跟隨系統",
+  "themeModeLight": "淺色",
+  "themeModeDark": "深色",
+  "privacyPolicyTitle": "隱私政策",
+  "userAgreementTitle": "用戶協議",
+  "privacyPolicyPlaceholder": "隱私政策內容將在後續版本補充。",
+  "userAgreementPlaceholder": "用戶協議內容將在後續版本補充。",
+  "versionLabel": "版本號",
+  "versionUnavailable": "暫時無法讀取版本資訊"
+}

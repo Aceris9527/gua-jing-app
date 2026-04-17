@@ -1,0 +1,141 @@
+{
+  "@@locale": "zh",
+  "appName": "卦境",
+  "homeTab": "首页",
+  "meTab": "我的",
+  "homeSubtitle": "以六爻节奏整理问题，在一次完整起卦中获得可执行的情绪指引。",
+  "homeCapabilitiesTitle": "首版能力",
+  "homeCapability1": "1. 输入问题，选择关注主题。",
+  "homeCapability2": "2. 连续投币 6 次，自动生成主卦与变卦。",
+  "homeCapability3": "3. 查看一句话结果、详细解读并分享。",
+  "startDivinationButton": "开始占卜",
+  "dailyReadingComingSoonButton": "今日一卦（即将开放）",
+  "complianceNotice": "本应用仅提供娱乐占卜与传统文化体验，不构成医疗、投资或未来结果承诺。",
+  "dailyReadingTitle": "今日一卦",
+  "dailyReadingReservedTitle": "V1.5 预留能力",
+  "dailyReadingComingSoonDescription": "今日一卦将在 V1.5 开放，当前版本先完成起卦与结果闭环。",
+  "divinationSetupTitle": "问卦设置",
+  "divinationTopicTitle": "占卜类型",
+  "divinationTopicCareer": "事业",
+  "divinationTopicLove": "感情",
+  "divinationTopicWealth": "财运",
+  "divinationTopicGeneral": "其它（默认）",
+  "optionalQuestionTitle": "问题（可选）",
+  "optionalQuestionHint": "你可以写下此刻最想确认的问题，也可以留空直接起卦。",
+  "currentInfoTitle": "当前信息",
+  "timezoneFieldLabel": "当前时区",
+  "currentTimeFieldLabel": "当前时间",
+  "lunarFieldLabel": "农历干支",
+  "locationFieldLabel": "地理位置",
+  "loadingLabel": "正在获取",
+  "calculatingLabel": "正在计算",
+  "locationResolving": "正在申请定位权限并获取当前位置",
+  "locationPermissionHint": "进入页面时已申请定位权限，未授权则不显示",
+  "enteringShakePageButton": "进入摇卦页...",
+  "nextStepButton": "下一步",
+  "shakePageTitle": "摇卦页",
+  "refillForm": "重新填写",
+  "hexagramInterpretationTitle": "卦象解读",
+  "restartDivination": "重新起卦",
+  "coinRulesTitle": "投币规则",
+  "coinRuleOldYang": "3 阳 = 老阳（变爻）",
+  "coinRuleYoungYang": "2 阳 1 阴 = 少阳",
+  "coinRuleYoungYin": "2 阴 1 阳 = 少阴",
+  "coinRuleOldYin": "3 阴 = 老阴（变爻）",
+  "shakeDivinationTitle": "摇动起卦",
+  "ritualIntroLabel": "铜钱在上，龟壳在下。点击开始占卜后，铜钱会收入壳中，等待你摇动手机。",
+  "ritualLoadingCoinsLabel": "铜钱正在入壳，准备开始这一轮起卦。",
+  "ritualWaitingShakeLabel": "请拿起手机摇动。检测到停止后，龟壳会倒出铜钱并判定当前爻。",
+  "ritualShakingLabel": "正在感应摇动强度，保持自然节奏，停下后自动落币。",
+  "ritualPouringLabel": "龟壳倒出铜钱，正在根据正反面判定本轮爻象。",
+  "ritualLineFocusLabel": "本轮卦象已显现，稍后会归位到左上角。",
+  "ritualLineDockingLabel": "卦象正在归位，准备进入下一轮。",
+  "ritualFinalExpandLabel": "六爻已成，正在展开完整卦象。",
+  "ritualResultReadyLabel": "卦象解读已生成。",
+  "shakeGuideIdle": "请摇动手机",
+  "shakeGuideActive": "继续自然摇动，停下后自动落币",
+  "shakeGuideDescription": "系统会在你停止摇动后自动判定当前爻。",
+  "shakeGuideFallbackDescription": "当前环境无法稳定读取传感器，可点击下方按钮模拟摇动。",
+  "shakeGuideSimulateButton": "未触发时，点此模拟摇动",
+  "shakeGuideSimulateOnlyButton": "点击模拟摇动",
+  "coinFaceYang": "阳",
+  "coinFaceYin": "阴",
+  "lineOldYang": "老阳",
+  "lineYoungYang": "少阳",
+  "lineOldYin": "老阴",
+  "lineYoungYin": "少阴",
+  "resultPageTitle": "结果",
+  "resultEmptyTitle": "还没有可展示的结果",
+  "resultEmptyMessage": "请先完成 6 次投币，再进入结果页。",
+  "resultEmptyAction": "返回起卦",
+  "resultDetailTitle": "详细解读",
+  "hexagramStructureTitle": "六爻结构",
+  "questionLabel": "你的问题：",
+  "contextSnapshotTitle": "问卦背景",
+  "timezoneLabel": "时区：",
+  "currentTimeLabel": "时间：",
+  "lunarLabel": "农历：",
+  "locationLabel": "位置：",
+  "fallbackSummary": "眼前局势有推进空间，但更适合在观察中稳步行动。",
+  "fallbackDetail": "当前卦象暂无专属解读，建议把注意力放回现实处境：先澄清目标，再用稳定节奏推进下一步。",
+  "shareResultButton": "分享结果",
+  "shareTitle": "卦境 · 本次占卜结果",
+  "shareQuestionEmpty": "未填写具体问题",
+  "shareSummaryLabel": "一句话：{value}",
+  "@shareSummaryLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "shareDetailLabel": "补充：{value}",
+  "@shareDetailLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "primaryHexagramLabel": "主卦：{value}",
+  "@primaryHexagramLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "changedHexagramLabel": "变卦：{value}",
+  "@changedHexagramLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "generatedAtLabel": "起卦时间：{value}",
+  "@generatedAtLabel": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "hexagramLineOrdinal": "第{value}爻",
+  "@hexagramLineOrdinal": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "historyTitle": "占卜历史",
+  "historyEntryDescription": "查看本地保存的起卦记录，并进入对应结果页回看。",
+  "historyEmptyState": "还没有历史记录，完成一次占卜后会自动保存到这里。",
+  "historyLoadError": "历史记录读取失败，请稍后重试。",
+  "historyResultTitle": "历史结果",
+  "historyResultMissing": "没有找到对应的历史记录。",
+  "historySummaryChip": "历史回看",
+  "meNicknamePlaceholder": "未登录用户",
+  "meSubtitlePlaceholder": "以平稳节奏记录每一次问卦。",
+  "themeModeTitle": "主题模式",
+  "themeModeSystem": "跟随系统",
+  "themeModeLight": "浅色",
+  "themeModeDark": "深色",
+  "privacyPolicyTitle": "隐私政策",
+  "userAgreementTitle": "用户协议",
+  "privacyPolicyPlaceholder": "隐私政策内容将在后续版本补充。",
+  "userAgreementPlaceholder": "用户协议内容将在后续版本补充。",
+  "versionLabel": "版本号",
+  "versionUnavailable": "暂时无法读取版本信息"
+}
